@@ -1,2 +1,13 @@
-# saas-homepage
-A modern SaaS landing page designed using HTML and CSS, featuring a responsive layout with navigation bar, hero section, and clean UI design.
+# Modern SaaS Homepage
+
+A simple modern SaaS landing page built using HTML and CSS.
+
+## Technologies
+- HTML5
+- CSS3
+
+## How to Run
+Open index.html in any browser.
+
+## Author
+Mounika – CSBS Student
